@@ -1,0 +1,22 @@
+# Firebase
+firebase-admin==6.4.0
+
+# FastAPI 웹 프레임워크
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# HTTP 클라이언트
+aiohttp==3.9.1
+
+# Redis
+redis==5.0.1
+
+# GCP Secret Manager (GCP 배포용)
+google-cloud-secret-manager==2.18.0
+
+# [임시 테스트 코드] GCP Cloud Storage (테스트용) - 정상 확인 후 이 줄 삭제
+google-cloud-storage==2.14.0
+
+# 기타 유틸리티
+python-dotenv==1.0.0
+
